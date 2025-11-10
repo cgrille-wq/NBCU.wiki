@@ -5,3 +5,8 @@ CERT environment
 
 - apk de Android
   4.1.0 bajada a files del celular
+
+- Trackable url samsung
+  thread de donde está el wgt
+https://toolboxtve.slack.com/archives/C054NK63DQE/p1762539610267699?thread_ts=1762519959.396599&cid=C054NK63DQE
+  uniplus_cert20251105-4.0.2.wgt
