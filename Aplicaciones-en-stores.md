@@ -10,3 +10,7 @@ CERT environment
   thread de donde está el wgt
 https://toolboxtve.slack.com/archives/C054NK63DQE/p1762539610267699?thread_ts=1762519959.396599&cid=C054NK63DQE
   uniplus_cert20251105-4.0.2.wgt
+
+- Browser stack
+Browserstack
+licencias@tbxnet.com / 2dK#pb#R9y6DN*6
