@@ -5,6 +5,7 @@ CERT environment
 
 - apk de Android
   4.1.0 bajada a files del celular
+https://drive.google.com/drive/folders/1GbZP8H75RzRi-sLuRveo9t6yFRP_Ou4w 
 
 - Trackable url samsung
   thread de donde está el wgt
