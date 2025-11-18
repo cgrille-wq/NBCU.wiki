@@ -1,0 +1,18 @@
+curl para suscribirse
+
+curl -X 'POST' \
+  'https://roku-api-cert.tbxapis.com/v1/roku/nbcu/accedo/subscribe' \
+  -H 'accept: application/json' \
+  -H 'Authorization: 8e4e78acc418dfa11447aeb6108859b6' \
+  -H 'Content-Type: application/json' \
+  -d '{
+  "email": "test-user-ab@test-server.com",
+  "password": "1234",
+  "rokuId": "TestUserAB123",
+  "country": "ZZ",
+  "data": {
+    "name": "Test",
+    "lastname": "User"
+  }
+}'
+
