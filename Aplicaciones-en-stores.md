@@ -7,6 +7,12 @@ CERT environment
   4.1.0 bajada a files del celular
 https://drive.google.com/drive/folders/1GbZP8H75RzRi-sLuRveo9t6yFRP_Ou4w 
 
+  Nueva APK
+  https://drive.google.com/file/d/1dsNfl_t688QVdg8TzBO1WWWYBeKTUP48/view?usp=sharing
+
+   11/12/2025 - ultima version de apk
+ https://drive.google.com/file/d/1dsNfl_t688QVdg8TzBO1WWWYBeKTUP48/view?usp=sharing 
+
 - Trackable url samsung
   thread de donde está el wgt
 https://toolboxtve.slack.com/archives/C054NK63DQE/p1762539610267699?thread_ts=1762519959.396599&cid=C054NK63DQE
