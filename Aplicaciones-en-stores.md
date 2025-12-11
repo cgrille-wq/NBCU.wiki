@@ -1,7 +1,7 @@
 CERT environment
 
 - Downloads: apk de Galaxy
-  UniversalPlus_v4.1.0-samsung-cert-release.apk
+  [UniversalPlus_v4.1.0-samsung-cert-release.apk](https://drive.google.com/file/d/1RIhAR9qRm55K62CxuX0OmMEAxTfTIrhT/view?usp=sharing
 
 - apk de Android
   4.1.0 bajada a files del celular
@@ -15,3 +15,6 @@ https://toolboxtve.slack.com/archives/C054NK63DQE/p1762539610267699?thread_ts=17
 - Browser stack
 Browserstack
 licencias@tbxnet.com / 2dK#pb#R9y6DN*6
+
+- IAP Apple cert
+ir a testflight y ahi esta version 4.2.0 (11)
