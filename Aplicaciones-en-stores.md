@@ -24,3 +24,5 @@ licencias@tbxnet.com / 2dK#pb#R9y6DN*6
 
 - IAP Apple cert
 ir a testflight y ahi esta version 4.2.0 (11)
+
+Apple connect https://appstoreconnect.apple.com/login?targetUrl=%2Faccess%2Fusers%2Fsandbox&authResult=FAILED
