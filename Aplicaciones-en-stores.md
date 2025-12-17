@@ -26,3 +26,7 @@ licencias@tbxnet.com / 2dK#pb#R9y6DN*6
 ir a testflight y ahi esta version 4.2.0 (11)
 
 Apple connect https://appstoreconnect.apple.com/login?targetUrl=%2Faccess%2Fusers%2Fsandbox&authResult=FAILED
+
+- ROKU - thread donde esta la aplicación
+https://toolboxtve.slack.com/archives/C054NK63DQE/p1765383454938649?thread_ts=1764245676.391429&cid=C054NK63DQE
+https://my.roku.com/account/add/59PTVJR 
