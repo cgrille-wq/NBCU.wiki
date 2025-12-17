@@ -30,3 +30,10 @@ Apple connect https://appstoreconnect.apple.com/login?targetUrl=%2Faccess%2Fuser
 - ROKU - thread donde esta la aplicación
 https://toolboxtve.slack.com/archives/C054NK63DQE/p1765383454938649?thread_ts=1764245676.391429&cid=C054NK63DQE
 https://my.roku.com/account/add/59PTVJR 
+
+Instrucciones:
+System reset factory
+Login con nueva cuenta roku
+link a la aplicación beta  en web roku
+Ingresar el código de la app
+
