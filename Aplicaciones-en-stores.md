@@ -1,7 +1,11 @@
 CERT environment
 
 - Downloads: apk de Galaxy
+  CERT
   [UniversalPlus_v4.1.0-samsung-cert-release.apk](https://drive.google.com/file/d/1RIhAR9qRm55K62CxuX0OmMEAxTfTIrhT/view?usp=sharing
+
+  UAT
+  https://apps.samsung.com/betastore/closeAppDetail.as?appId=com.play.universal.samsung.uat&cId=000008696219
 
 - apk de Android
   4.1.0 bajada a files del celular
