@@ -41,3 +41,18 @@ Login con nueva cuenta roku
 link a la aplicación beta  en web roku
 Ingresar el código de la app
 
+
+Usuarios ROKU
+- mcgrille@gmail.com
+  Alcaraz2403
+
+- cgrille+testroku@toolboxtve.com
+rokutest
+
+cgrille+testroku2@toolboxtve.com
+pwd de roku> rokutest
+pwd de Universal - g69s7hdv - actualizada por el reset pwd de toolbox admin
+Renovación automatica el 17 de febrero 2026
+
+
+
