@@ -1,13 +1,13 @@
 CERT environment
 
-- Downloads: apk de Galaxy
+1 - Downloads: apk de Galaxy
   CERT
   [UniversalPlus_v4.1.0-samsung-cert-release.apk](https://drive.google.com/file/d/1RIhAR9qRm55K62CxuX0OmMEAxTfTIrhT/view?usp=sharing
 
   UAT
   https://apps.samsung.com/betastore/closeAppDetail.as?appId=com.play.universal.samsung.uat&cId=000008696219
 
-- apk de Android
+2 - apk de Android
   4.1.0 bajada a files del celular
 https://drive.google.com/drive/folders/1GbZP8H75RzRi-sLuRveo9t6yFRP_Ou4w 
 
@@ -31,9 +31,12 @@ ir a testflight y ahi esta version 4.2.0 (11)
 
 Apple connect https://appstoreconnect.apple.com/login?targetUrl=%2Faccess%2Fusers%2Fsandbox&authResult=FAILED
 
-- ROKU - thread donde esta la aplicación
+3 - ROKU - thread donde esta la aplicación
 https://toolboxtve.slack.com/archives/C054NK63DQE/p1765383454938649?thread_ts=1764245676.391429&cid=C054NK63DQE
 https://my.roku.com/account/add/59PTVJR 
+
+Documento de instalación
+https://docs.google.com/document/d/1YoAQy4q0F9FVdWS4ZaA0uwhCodnRi4sf/edit  
 
 Instrucciones:
 System reset factory
@@ -47,6 +50,7 @@ Usuarios ROKU
   Alcaraz2403
 
 - cgrille+testroku@toolboxtve.com
+- cgrille@toolboxtve.com - usuario del store
 rokutest
 
 cgrille+testroku2@toolboxtve.com
