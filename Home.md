@@ -3,7 +3,7 @@ Welcome to the NBCU wiki!
 Kibana
 
 https://kibana-insights.tbxnet.com/s/insights/app/home#/
-https://kibana-insights-cert.tbxnet.com
+https://kibana-cross.tbxapis.com/
 cgrille
 4TqA3t9fVUBdXmJvdXfw
 
