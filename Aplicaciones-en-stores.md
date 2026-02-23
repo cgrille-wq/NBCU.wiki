@@ -49,7 +49,7 @@ Usuarios ROKU
 - mcgrille@gmail.com
   Alcaraz2403
 
-- cgrille+testroku@toolboxtve.com
+- cgrille+testroku@toolboxtve.com - pwd: 39em7qha
 - cgrille@toolboxtve.com - usuario del store
 rokutest
 
