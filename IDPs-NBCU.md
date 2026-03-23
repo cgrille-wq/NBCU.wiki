@@ -5,3 +5,4 @@ Existen 3 IDPs para NBCU
 
 Ejemplo:
 - IDP Prensa - omar.alvarado - uplus-123
+- Se configura el entitlement de manera distinta: con urn y el producto
