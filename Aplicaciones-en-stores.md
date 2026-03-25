@@ -14,6 +14,13 @@ https://drive.google.com/drive/folders/1GbZP8H75RzRi-sLuRveo9t6yFRP_Ou4w
   Nueva APK
   https://drive.google.com/file/d/1dsNfl_t688QVdg8TzBO1WWWYBeKTUP48/view?usp=sharing
 
+24/03/26
+appdistribution.firebase.google.com
+
+download app tester
+
+
+
    11/12/2025 - ultima version de apk
  https://drive.google.com/file/d/1dsNfl_t688QVdg8TzBO1WWWYBeKTUP48/view?usp=sharing 
 
