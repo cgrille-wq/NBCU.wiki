@@ -6,5 +6,8 @@ Usuario mail toolbox
 
 Telefono2403.
 
+Pagina para NBCU: https://app.singular.net/#/react/testing-console
+
+
 
 https://support.singular.net/hc/en-us/articles/4411780525979-Types-of-Device-IDs
