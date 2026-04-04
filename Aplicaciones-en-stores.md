@@ -78,4 +78,6 @@ ngw58orq
 cuenta de roku seteada en Brazil
 cedigb@gmail.com
 toolbox123
+Crear cuenta de Universal PROD
+pwd: abcdef
 
