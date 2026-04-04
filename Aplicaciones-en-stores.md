@@ -75,7 +75,7 @@ PRODUCCION cuenta universal+
 mail yahoo
 ngw58orq
 
-cuenta de roku:
+cuenta de roku seteada en Brazil
 cedigb@gmail.com
 toolbox123
 
