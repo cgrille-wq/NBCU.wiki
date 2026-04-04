@@ -22,3 +22,4 @@ BETA CHANNEL - 25/03/2026
 https://my.roku.com/account/add/ZQTMDVK
 
 cedigb+roku1@gmail.com
+abcdef123
