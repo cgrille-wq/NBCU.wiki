@@ -76,6 +76,6 @@ mail yahoo
 ngw58orq
 
 cuenta de roku:
-cedigb0@gmail.com
+cedigb@gmail.com
 toolbox123
 
