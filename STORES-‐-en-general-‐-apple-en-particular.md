@@ -35,7 +35,9 @@ licencias@tbxnet.com / 2dK#pb#R9y6DN*6
 
 - IAP Apple cert
 
-Revisar video para bajar la aplicacion de testflight> https://drive.google.com/file/d/1PCXh1R_D28ochK42G4Q0-T3GZ7IgJ4It/view 
+Revisar video para bajar la aplicacion de testflight>
+ https://drive.google.com/file/d/1PCXh1R_D28ochK42G4Q0-T3GZ7IgJ4It/view 
+la grabación está en my drives - recordings - y es yzr-htio-orn 
 ir a testflight y ahi esta version 4.2.0 (11)
 
 Apple connect https://appstoreconnect.apple.com/login?targetUrl=%2Faccess%2Fusers%2Fsandbox&authResult=FAILED
