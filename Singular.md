@@ -11,3 +11,6 @@ Pagina para NBCU: https://app.singular.net/#/react/testing-console
 
 
 https://support.singular.net/hc/en-us/articles/4411780525979-Types-of-Device-IDs
+
+Device type
+https://support.singular.net/hc/en-us/articles/31496864868635-Server-to-Server-EVENT-Endpoint-API-Reference
