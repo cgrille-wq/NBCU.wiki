@@ -85,3 +85,7 @@ toolbox123
 Crear cuenta de Universal PROD
 pwd: abcdef
 
+
+Android - pruebas de IAP
+Pay billing lab
+screen recording lo graba en internal storage DCIM screen recordings
