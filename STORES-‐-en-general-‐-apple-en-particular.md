@@ -19,7 +19,7 @@ appdistribution.firebase.google.com
 
 download app tester
 
-
+Suscripciones en Google store> https://play.google.com/store/account/orderhistory
 
    11/12/2025 - ultima version de apk
  https://drive.google.com/file/d/1dsNfl_t688QVdg8TzBO1WWWYBeKTUP48/view?usp=sharing 
