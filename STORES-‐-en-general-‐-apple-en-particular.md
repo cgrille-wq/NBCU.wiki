@@ -33,7 +33,7 @@ https://toolboxtve.slack.com/archives/C054NK63DQE/p1762539610267699?thread_ts=17
 Browserstack
 licencias@tbxnet.com / 2dK#pb#R9y6DN*6
 
-- IAP Apple cert
+- APPLE - IAP Apple cert
 
 Revisar video para bajar la aplicacion de testflight>
  https://drive.google.com/file/d/1PCXh1R_D28ochK42G4Q0-T3GZ7IgJ4It/view 
@@ -41,6 +41,11 @@ la grabación está en my drives - recordings - y es yzr-htio-orn
 ir a testflight y ahi esta version 4.2.0 (11)
 
 Apple connect https://appstoreconnect.apple.com/login?targetUrl=%2Faccess%2Fusers%2Fsandbox&authResult=FAILED
+Cuenta de sandbox para apple connect: cecigrilletest@gmail.com
+Monitor2403
+Pwd de apple account
+Monitor2403.
+
 
 3 - ROKU - thread donde esta la aplicación
 https://toolboxtve.slack.com/archives/C054NK63DQE/p1765383454938649?thread_ts=1764245676.391429&cid=C054NK63DQE
