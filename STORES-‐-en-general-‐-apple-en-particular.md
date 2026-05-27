@@ -90,6 +90,7 @@ toolbox123
 Crear cuenta de Universal PROD
 pwd: abcdef
 
+Codigo del beta channel CERT> [ZQTMDVK](https://my.roku.com/account/add/ZQTMDVK)
 
 Android - pruebas de IAP
 Pay billing lab
