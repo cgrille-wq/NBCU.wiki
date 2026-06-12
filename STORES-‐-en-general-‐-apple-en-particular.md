@@ -46,6 +46,8 @@ Monitor2403
 Pwd de apple account
 Monitor2403.
 
+Sandbox account cecigrilletest+mx001@gmail.com / Toolbox123
+
 
 3 - ROKU - thread donde esta la aplicación
 https://toolboxtve.slack.com/archives/C054NK63DQE/p1765383454938649?thread_ts=1764245676.391429&cid=C054NK63DQE
