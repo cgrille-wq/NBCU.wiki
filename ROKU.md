@@ -17,7 +17,8 @@ curl -X 'POST' \
 }'
 
 
-BETA CHANNEL - 25/03/2026
+BETA CHANNEL - 25/03/2026 - ZQTMDVK
+https://my.roku.com/account/add?channel=ZQTMDVK 
 
 https://my.roku.com/account/add/ZQTMDVK
 Usuario de Brasil:
