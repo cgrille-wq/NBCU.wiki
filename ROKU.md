@@ -26,4 +26,11 @@ Usuario de Brasil:
 cedigb+roku1@gmail.com
 abcdef123
 
+Usuarios de testing para CERT / pwd abcdef (la primera línea del teclado de roku)
+
+cgrille+testroku10@toolboxtve.com
+cgrille+testroku11@toolboxtve.com
+cgrille+testroku12@toolboxtve.com
+cgrille+testroku13@toolboxtve.com
+cgrille+testroku14@toolboxtve.com
 
