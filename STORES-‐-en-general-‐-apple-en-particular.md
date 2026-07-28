@@ -55,7 +55,10 @@ Sandbox account
 - cedigb+04@gmail.com / Monitor2403
 - cedigb+05@gmail.com / Monitor2403
 
-
+Apple, cuenta real para comprar
+cedigb@gmail.com
+celu personal para autenticar
+Monitor2403.
 
 
 3 - ROKU - thread donde esta la aplicación
