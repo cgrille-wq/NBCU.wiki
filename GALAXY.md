@@ -5,3 +5,5 @@ For subscriptions, the subscription cycle is automatically renewed every 10 minu
 
 Cuentas de testing
 
+Importante para Galaxy -  y que se seleccionen los planes - Tener el store de Galaxy con los datos de cache incorrectos si hay un error en la selección de planes o bien luego de seleccionar los planes y antes de la compra
+
